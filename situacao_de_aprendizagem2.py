@@ -31,7 +31,7 @@
      - Estatísticas de estoque no Relatório.
      - Exportação do histórico para CSV.
 =======================================================================
-TESTE NA BRANCH "PIMP"
+Teste de requeste de pull para o GitHub Classroom (SA2) – 2024-06-10
 """
 
 import json, os, csv, statistics
